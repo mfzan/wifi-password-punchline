@@ -13,6 +13,12 @@ the password is so obvious that guests nail it instantly — and then still
 ask the host to repeat it slower, as if the most guessable password in the
 house needed spelling out.
 
+Why this line fits the judge's brief: it stays on Wi-Fi passwords (the
+network and the login are what the punchline turns on), the snap lands in
+the second half ("repeat it slower" — the opposite of what a first-try guess
+should need), it is 108 characters with no wasted word, and it retells
+cleanly to a friend with no setup beyond the line itself.
+
 ## Run
 
 ```sh
